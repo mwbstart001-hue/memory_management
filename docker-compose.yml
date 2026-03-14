@@ -1,0 +1,6 @@
+services:
+  mem_sim:
+    build: .
+    image: mem_sim:latest
+    container_name: mem_sim
+    stdin_open: true

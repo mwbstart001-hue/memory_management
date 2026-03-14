@@ -1,0 +1,10 @@
+# 排除不必要的文件
+.DS_Store
+mem_sim
+mem_sim.dSYM
+.git
+.gitignore
+*.o
+compile.bat
+
+# 明确允许 Makefile, Dockerfile 等构建相关文件（默认不排除则允许）
